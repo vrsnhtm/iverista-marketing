@@ -36,7 +36,7 @@ export function VideoReel() {
 
   return (
     <section id="reel" aria-labelledby="reel-heading" className="bg-espresso py-24 text-cream sm:py-28 lg:py-32">
-      <div className="container-x grid gap-12 lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-center lg:gap-20">
+      <div className="container-x grid gap-12 lg:grid-cols-[minmax(0,1fr)_26rem] lg:items-center lg:gap-20">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -57,7 +57,7 @@ export function VideoReel() {
           ) : null}
         </motion.div>
 
-        <div className="mx-auto w-full max-w-xs lg:mx-0">
+        <div className="mx-auto w-full max-w-sm lg:mx-0">
           <div className="relative overflow-hidden rounded-[1.75rem] border border-cream/15 bg-black shadow-2xl shadow-black/40">
             <div className="aspect-[9/16]">
               {failed ? (
