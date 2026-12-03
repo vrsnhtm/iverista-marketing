@@ -63,6 +63,53 @@ const testimonials: Testimonial[] = [
     name: 'M.J.P',
     role: 'Customer review',
   },
+  {
+    quote:
+      'Satisfied with the Sea Salt Latte. Smooth coffee, balanced salty-sweet foam, and refreshing over ice. Would recommend! ☕☕☕',
+    rating: 5,
+    name: 'Zel',
+    role: 'Customer review',
+  },
+  {
+    quote:
+      'We ordered coffee and matcha latte, all goods. Masarap lahat ng coffee :DD',
+    rating: 5,
+    name: 'L.C.I',
+    role: 'Customer review',
+  },
+  {
+    quote:
+      'Nagustuhan ng anak ko yung matcha, legit hindi puro tamis 💖 Same sa signature dark choco, masarap siya. Pasado samin kesa sa iba.',
+    rating: 5,
+    name: 'G.T.S',
+    role: 'Customer review',
+  },
+  {
+    quote:
+      'Solid ng matcha nito ha? Di na ata ako mag SB boss? HAHAHAHAHAHA approved ka sakin 🫶',
+    rating: 5,
+    name: 'Hart',
+    role: 'Customer review',
+  },
+  {
+    quote:
+      'Solid spanish latte, hindi masyadong matamis kaya di nakakaumay. Highly recommended 💯',
+    rating: 5,
+    name: 'T.M.A',
+    role: 'Customer review',
+  },
+  {
+    quote: 'Quality!!! Must try!!! ✨️',
+    rating: 5,
+    name: 'M.S',
+    role: 'Customer review',
+  },
+  {
+    quote: 'Thank you so much po, sobrang sarap ng sea salt latte 🔥',
+    rating: 5,
+    name: 'K.C',
+    role: 'Customer review',
+  },
 ]
 
 function Stars({ rating = 5 }: { rating?: number }) {
